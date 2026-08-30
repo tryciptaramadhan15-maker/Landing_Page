@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jasa Video Editor Profesional & Motion Creator oleh Try Cipta Ramadhan (TCR Studio). Spesialis Short-Form Reels/TikTok, YouTube High-Retention, Color Grading, dan Motion Graphics.">
+    <title>TCR Studio | Jasa Video Editor & Motion Creator Profesional</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Spotlight Cursor Follower -->
+    <div class="cursor-spotlight" id="cursorSpotlight"></div>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-content">
+            <span class="pulse-dot"></span>
+            <span>🔥 <strong>Slot Editing Terbatas:</strong> Open Project untuk Batch Bulan Ini | <em>Diskon 15% untuk Paket Konten Bulanan</em></span>
+            <a href="#calculator" class="badge-link">Klaim Promo →</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <div class="logo-icon"><i class="fas fa-play"></i></div>
+                <span>TCR.<span>STUDIO</span></span>
+                <span class="pro-tag">PRO EDITOR</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#before-after" class="nav-item">Before & After</a></li>
+                <li><a href="#services" class="nav-item">Layanan</a></li>
+                <li><a href="#styles" class="nav-item">Gaya Editing</a></li>
+                <li><a href="#portfolio" class="nav-item">Showcase</a></li>
+                <li><a href="#calculator" class="nav-item highlight-link">⚡ Kalkulator Harga</a></li>
+                <li><a href="#process" class="nav-item">Alur Kerja</a></li>
+                <li><a href="#faq" class="nav-item">FAQ</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#calculator" class="btn-primary nav-cta">
+                    <span>Mulai Proyek</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu navigasi">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION (2-COLUMN HIGH-IMPACT LAYOUT) -->
+    <header id="hero" class="hero-section">
+        <div class="hero-glow-circle"></div>
+        <div class="hero-container">
+            
+            <!-- Hero Left: Title, Subtitle, & CTA Buttons -->
+            <div class="hero-text-col fade-up">
+                <div class="status-pill">
+                    <span class="pulse-dot active"></span>
+                    <span>Tersedia untuk Proyek Baru & Kontrak Kreator</span>
+                </div>
+
+                <h1 class="hero-title">
+                    Ubah Raw Footage Menjadi <br>
+                    <span class="gradient-text type-anim">Konten Viral & Sinematik</span> <br>
+                    Berretensi Tinggi.
+                </h1>
+
+                <p class="hero-subtitle">
+                    Spesialis <strong>High-Retention Video Editing</strong> untuk TikTok, Reels, YouTube, dan Iklan Brand. Kami menggabungkan psikologi visual, sound design imersif, dan color grading kelas film untuk melejitkan <em>watch time</em> audiens Anda.
+                </p>
+
+                <div class="hero-cta-group">
+                    <a href="#calculator" class="btn-primary btn-glow">
+                        <i class="fas fa-calculator"></i>
+                        <span>Hitung Estimasi Biaya</span>
+                    </a>
+                    <a href="#before-after" class="btn-secondary">
+                        <i class="fas fa-sliders"></i>
+                        <span>Tes Before vs After</span>
+                    </a>
+                </div>
+
+                <!-- Live Social Proof Badges -->
+                <div class="hero-proof-row">
+                    <div class="proof-avatars">
+                        <div class="avatar-circle"><i class="fas fa-user"></i></div>
+                        <div class="avatar-circle"><i class="fas fa-user-tie"></i></div>
+                        <div class="avatar-circle"><i class="fas fa-user-ninja"></i></div>
+                        <div class="avatar-circle add-more">+50</div>
+                    </div>
+                    <div class="proof-text">
+                        <div class="stars">★★★★★ <strong>4.9/5.0</strong></div>
+                        <span>Dipercaya 50+ Kreator, Agensi, & Brand</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right: Interactive NLE Video Editor Simulator -->
+            <div class="hero-visual-col fade-up">
+                <div class="nle-editor-card" id="nleCard">
+                    <!-- Window Header -->
+                    <div class="nle-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="nle-title">
+                            <i class="fas fa-film"></i> TCR_Timeline_Master_4K.prproj
+                        </div>
+                        <div class="nle-status-badge">
+                            <span class="recording-dot"></span> 4K 60FPS HDR
+                        </div>
+                    </div>
+
+                    <!-- Video Preview Screen Inside NLE -->
+                    <div class="nle-preview-screen" id="nlePreviewScreen">
+                        <div class="preview-overlay">
+                            <!-- Animated Sample Screen Visual -->
+                            <div class="preview-visual" id="nlePreviewVisual">
+                                <div class="hud-grid"></div>
+                                <div class="cinematic-bars"></div>
+                                
+                                <!-- Dynamic Speaker & Soundwave Visualizer -->
+                                <div class="scene-subject-wrapper" id="sceneSubjectWrapper">
+                                    <div class="subject-silhouette">
+                                        <i class="fas fa-user-astronaut"></i>
+                                    </div>
+                                    <div class="subject-audio-rings" id="subjectAudioRings">
+                                        <span class="ring r1"></span>
+                                        <span class="ring r2"></span>
+                                        <span class="ring r3"></span>
+                                    </div>
+                                </div>
+
+                                <div class="subject-box" id="subjectBox">
+                                    <div class="target-bracket tl"></div>
+                                    <div class="target-bracket tr"></div>
+                                    <div class="target-bracket bl"></div>
+                                    <div class="target-bracket br"></div>
+                                    <div class="tracking-tag"><i class="fas fa-crosshairs"></i> AI Face Lock <span class="tag-status">TRACKING</span></div>
+                                </div>
+
+                                <!-- Dynamic Audio Visualizer Bars inside Screen -->
+                                <div class="screen-audio-visualizer" id="screenAudioVis">
+                                    <span class="v-bar" style="--h: 60%"></span>
+                                    <span class="v-bar" style="--h: 85%"></span>
+                                    <span class="v-bar" style="--h: 40%"></span>
+                                    <span class="v-bar" style="--h: 95%"></span>
+                                    <span class="v-bar" style="--h: 70%"></span>
+                                    <span class="v-bar" style="--h: 50%"></span>
+                                    <span class="v-bar" style="--h: 90%"></span>
+                                    <span class="v-bar" style="--h: 65%"></span>
+                                </div>
+
+                                <!-- Dynamic Animated Kinetic Captions -->
+                                <div class="dynamic-caption-preview" id="dynamicCaption">
+                                    <span class="word w1">STOP</span>
+                                    <span class="word w2 highlight-yellow">SCROLLING!</span>
+                                    <span class="word w3">LIHAT HASILNYA 🚀</span>
+                                </div>
+                            </div>
+
+                            <!-- Floating Live Metrics Inside Preview -->
+                            <div class="preview-float-badge float-top-right" id="retentionBadge">
+                                <i class="fas fa-chart-line"></i> Retention: <strong id="retentionVal">89.4%</strong>
+                            </div>
+                            <div class="preview-float-badge float-bottom-left">
+                                <i class="fas fa-waveform-lines"></i> SFX Mastered: <strong id="lufsVal">-14 LUFS</strong>
+                            </div>
+
+                            <!-- Interactive Tool Feedback Tooltip -->
+                            <div class="nle-tool-toast" id="nleToolToast">Tool: Razor Cut (C)</div>
+
+                            <!-- Play/Pause Big Center Trigger -->
+                            <button class="nle-center-play-btn" id="nlePlayBtn" aria-label="Play atau Pause Interactive Timeline">
+                                <i class="fas fa-play" id="nlePlayIcon"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Transport Controls -->
+                    <div class="nle-controls">
+                        <div class="nle-timecode" id="timecodeDisplay">00:00:13:19</div>
+                        
+                        <div class="transport-buttons">
+                            <button class="transport-btn" id="btnToStart" title="Jump to Start (Home)"><i class="fas fa-backward-fast"></i></button>
+                            <button class="transport-btn" id="btnPrevFrame" title="Prev Frame (Left Arrow)"><i class="fas fa-backward-step"></i></button>
+                            <button class="transport-btn main-play" id="btnTogglePlay" title="Play/Pause (Spacebar)"><i class="fas fa-play" id="transportPlayIcon"></i></button>
+                            <button class="transport-btn" id="btnNextFrame" title="Next Frame (Right Arrow)"><i class="fas fa-forward-step"></i></button>
+                            <button class="transport-btn" id="btnLoop" title="Loop Timeline"><i class="fas fa-repeat"></i></button>
+                        </div>
+
+                        <div class="nle-tools" id="nleTools">
+                            <span class="tool-btn tool-active" data-tool="select" title="Selection Tool (V)"><i class="fas fa-arrow-pointer"></i></span>
+                            <span class="tool-btn" data-tool="razor" title="Razor Cut Tool (C)"><i class="fas fa-cut"></i></span>
+                            <span class="tool-btn" data-tool="curve" title="Speed Ramp Curve (B)"><i class="fas fa-bezier-curve"></i></span>
+                            <span class="tool-btn" data-tool="color" title="Lumetri Color Wheels (P)"><i class="fas fa-palette"></i></span>
+                            <span class="tool-btn" data-tool="mixer" title="Audio Mixer (M)"><i class="fas fa-sliders"></i></span>
+                        </div>
+                    </div>
+
+                    <!-- Interactive Multi-Track Timeline -->
+                    <div class="nle-timeline-container" id="timelineContainer">
+                        <!-- Playhead Scrubber -->
+                        <div class="nle-playhead" id="nlePlayhead">
+                            <div class="playhead-head"></div>
+                            <div class="playhead-line"></div>
+                        </div>
+
+                        <!-- Ruler / Time markers -->
+                        <div class="timeline-ruler">
+                            <span>00:00</span>
+                            <span>00:05</span>
+                            <span>00:10</span>
+                            <span>00:15</span>
+                            <span>00:20</span>
+                            <span>00:25</span>
+                        </div>
+
+                        <!-- Track V3: Animated Subtitles & Motion Graphic -->
+                        <div class="timeline-track track-subs">
+                            <div class="track-label"><i class="fas fa-closed-captioning"></i> SUB</div>
+                            <div class="track-clips">
+                                <div class="clip clip-accent interactive-clip" data-time="0" data-label="Hook Subtitle" style="left: 0%; width: 28%;">[🔥 Hook Animated Sub]</div>
+                                <div class="clip clip-accent interactive-clip" data-time="30" data-label="Keyword Pop" style="left: 30%; width: 38%;">[⚡ Keyword Pop Effect]</div>
+                                <div class="clip clip-accent interactive-clip" data-time="70" data-label="CTA Screen" style="left: 70%; width: 28%;">[🎯 CTA End Screen]</div>
+                            </div>
+                        </div>
+
+                        <!-- Track V2: Overlay & B-Roll / SFX -->
+                        <div class="timeline-track track-broll">
+                            <div class="track-label"><i class="fas fa-layer-group"></i> V2</div>
+                            <div class="track-clips">
+                                <div class="clip clip-broll interactive-clip" data-time="6" data-label="Drone B-Roll" style="left: 6%; width: 22%;">[Cinematic Drone]</div>
+                                <div class="clip clip-vfx interactive-clip" data-time="36" data-label="3D Float" style="left: 36%; width: 26%;">[3D Product Float]</div>
+                                <div class="clip clip-broll interactive-clip" data-time="68" data-label="Soundwave" style="left: 68%; width: 30%;">[Soundwave Graphic]</div>
+                            </div>
+                        </div>
+
+                        <!-- Track V1: Main A-Roll / Speaker -->
+                        <div class="timeline-track track-aroll">
+                            <div class="track-label"><i class="fas fa-video"></i> V1</div>
+                            <div class="track-clips">
+                                <div class="clip clip-main interactive-clip" data-time="0" data-label="Main 4K A-Roll" style="left: 0%; width: 100%;">
+                                    <span>[Main A-Roll | 4K 10-Bit Log | Teal & Orange LUT]</span>
+                                    <div class="clip-cuts" id="clipCutsContainer">
+                                        <span style="left: 20%;"></span>
+                                        <span style="left: 45%;"></span>
+                                        <span style="left: 75%;"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Track A1: Audio Dialogue -->
+                        <div class="timeline-track track-audio">
+                            <div class="track-label"><i class="fas fa-volume-high"></i> A1</div>
+                            <div class="track-clips">
+                                <div class="clip clip-audio interactive-clip" data-time="0" data-label="Voice EQ & Mastering" style="left: 0%; width: 100%;">
+                                    <div class="audio-waveform-sim" id="timelineAudioWave"></div>
+                                    <span>[Voice EQ + AI Voice De-Reverb + Compressor]</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Track SFX: Sound Points -->
+                        <div class="timeline-track track-sfx">
+                            <div class="track-label"><i class="fas fa-bolt"></i> SFX</div>
+                            <div class="track-clips">
+                                <div class="clip clip-sfx-point interactive-clip" data-time="2" data-label="Whoosh SFX" style="left: 2%; width: 8%;">Whoosh</div>
+                                <div class="clip clip-sfx-point interactive-clip" data-time="20" data-label="Impact SFX" style="left: 20%; width: 8%;">Impact</div>
+                                <div class="clip clip-sfx-point interactive-clip" data-time="44" data-label="Camera Click" style="left: 44%; width: 10%;">Camera Click</div>
+                                <div class="clip clip-sfx-point interactive-clip" data-time="72" data-label="Riser Sound" style="left: 72%; width: 8%;">Riser</div>
+                                <div class="clip clip-sfx-point interactive-clip" data-time="88" data-label="Bell Ting" style="left: 88%; width: 9%;">Bell Ting</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Tip -->
+                    <div class="nle-footer">
+                        <span><i class="fas fa-hand-pointer"></i> <strong>Tip Interaktif:</strong> Klik klip timeline, tekan tombol Play, atau gunakan tombol <strong>[Spacebar]</strong>!</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- LIVE STATS STRIP -->
+    <section id="stats" class="stats-section fade-up">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-eye"></i></div>
+                <div class="stat-number" data-target="18">0</div>
+                <span class="stat-suffix">M+</span>
+                <p class="stat-desc">Total Organic Views Klien</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-video"></i></div>
+                <div class="stat-number" data-target="380">0</div>
+                <span class="stat-suffix">+</span>
+                <p class="stat-desc">Video Selesai Dikerjakan</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-chart-pie"></i></div>
+                <div class="stat-number" data-target="86">0</div>
+                <span class="stat-suffix">%</span>
+                <p class="stat-desc">Rata-rata Audience Retention</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-bolt"></i></div>
+                <div class="stat-number" data-target="48">0</div>
+                <span class="stat-suffix">Jam</span>
+                <p class="stat-desc">Rata-rata Waktu Turnaround</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE BEFORE & AFTER COLOR GRADING & VFX SLIDER -->
+    <section id="before-after" class="before-after-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-wand-magic-sparkles"></i> The Editing Difference</div>
+            <h2>LIHAT KEAJAIBAN BEFORE VS AFTER</h2>
+            <p>Geser slider ke kiri dan kanan untuk membandingkan footage mentah (Flat Log) dengan hasil akhir yang telah melalui Color Grading Sinematik, Sound Design, dan Motion Polish.</p>
+        </div>
+
+        <div class="ba-interactive-wrapper">
+            <!-- Preset Style Selector -->
+            <div class="ba-presets">
+                <span class="preset-label"><i class="fas fa-palette"></i> Pilih Preset Grading:</span>
+                <button class="preset-btn active" data-preset="cinematic">
+                    <span class="color-dot teal-orange"></span> Cinematic Teal & Orange
+                </button>
+                <button class="preset-btn" data-preset="moody">
+                    <span class="color-dot moody-dark"></span> Moody Film Noir
+                </button>
+                <button class="preset-btn" data-preset="neon">
+                    <span class="color-dot cyberpunk"></span> Cyberpunk Neon
+                </button>
+                <button class="preset-btn" data-preset="clean">
+                    <span class="color-dot clean-vlog"></span> Clean Commercial Pop
+                </button>
+            </div>
+
+            <!-- The Split Comparison Container -->
+            <div class="ba-slider-container" id="baContainer">
+                
+                <!-- "AFTER" Layer (Full Finished Cinematic Quality) -->
+                <div class="ba-layer ba-after" id="baAfterLayer">
+                    <div class="ba-image-sim ba-img-after" id="baAfterBg">
+                        <div class="ba-after-decorations">
+                            <div class="cinematic-lens-flare"></div>
+                            <div class="after-badge">
+                                <i class="fas fa-check-circle"></i> AFTER (TCR STUDIO EDIT)
+                            </div>
+                            <div class="after-features-list">
+                                <span><i class="fas fa-sparkles"></i> 4K 10-bit Rec.709 Color Grade</span>
+                                <span><i class="fas fa-waveform"></i> Studio Sound Design & EQ</span>
+                                <span><i class="fas fa-bolt"></i> Retention Hook & Dynamic Zoom</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- "BEFORE" Layer (Raw Flat Dull Footage) -->
+                <div class="ba-layer ba-before" id="baBeforeLayer">
+                    <div class="ba-image-sim ba-img-before">
+                        <div class="ba-before-decorations">
+                            <div class="before-badge">
+                                <i class="fas fa-times-circle"></i> BEFORE (RAW FLAT LOG)
+                            </div>
+                            <div class="before-features-list">
+                                <span>❌ Warna Pucat & Kontras Mati</span>
+                                <span>❌ Audio Echo Tanpa Sound Effect</span>
+                                <span>❌ Pacing Monoton Bikin Skip</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Draggable Handle Divider -->
+                <div class="ba-handle" id="baHandle">
+                    <div class="handle-line"></div>
+                    <div class="handle-button">
+                        <i class="fas fa-chevron-left"></i>
+                        <i class="fas fa-chevron-right"></i>
+                    </div>
+                    <div class="handle-tag">DRAG</div>
+                </div>
+            </div>
+
+            <div class="ba-caption-note">
+                <i class="fas fa-circle-info"></i> <strong>Coba geser slider</strong> untuk melihat bagaimana kami mengubah video biasa menjadi konten yang memikat mata penonton sejak 3 detik pertama!
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE SERVICES -->
+    <section id="services" class="services-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-cube"></i> Layanan Unggulan</div>
+            <h2>KAMI BIKIN KONTEN ANDA TAMPIL BEDA</h2>
+            <p>Dari micro-content harian sampai mega-production, setiap detik video diracik dengan standar kualitas tertinggi.</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card interactive-tilt">
+                <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
+                <div class="service-badge">Paling Populer</div>
+                <h3>Short-Form Video (TikTok & Reels)</h3>
+                <p>Editing cepat dan dinamis gaya Alex Hormozi/Ali Abdaal. Dilengkapi dynamic subtitle bergerak, sound effects punchy, dan visual b-roll untuk menghentikan scroll jari penonton.</p>
+                
+                <ul class="service-perks">
+                    <li><i class="fas fa-check"></i> 3-Second Retention Hook Strategy</li>
+                    <li><i class="fas fa-check"></i> Subtitle Animasi & Emoji Kinetic</li>
+                    <li><i class="fas fa-check"></i> SFX Audio Punch (Whoosh, Pops, Hits)</li>
+                    <li><i class="fas fa-check"></i> Format 9:16 Siap Upload</li>
+                </ul>
+
+                <a href="#calculator" class="cta-link" onclick="selectServiceInCalc('shorts')">Pilih Paket Shorts →</a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card interactive-tilt">
+                <div class="service-icon"><i class="fab fa-youtube"></i></div>
+                <div class="service-badge">High Retention</div>
+                <h3>YouTube Long-Form Mastery</h3>
+                <p>Editing video YouTube mendalam (Vlog, Tutorial, Talking Head, Documentary ala Vox). Kami menjaga pacing agar rata-rata durasi tontonan (AVD) melesat naik di algoritma YouTube.</p>
+                
+                <ul class="service-perks">
+                    <li><i class="fas fa-check"></i> Smart Jump Cuts & Pacing Rhythm</li>
+                    <li><i class="fas fa-check"></i> Motion Graphics & Screen Recordings</li>
+                    <li><i class="fas fa-check"></i> Audio Mastering & Noise Reduction</li>
+                    <li><i class="fas fa-check"></i> Bonus Rekomendasi Thumbnail Hook</li>
+                </ul>
+
+                <a href="#calculator" class="cta-link" onclick="selectServiceInCalc('youtube')">Pilih Paket YouTube →</a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card interactive-tilt">
+                <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+                <div class="service-badge">High Conversion</div>
+                <h3>Commercial & Social Media Ads</h3>
+                <p>Video iklan produk, UGC (User Generated Content), dan promo brand yang dirancang untuk menghasilkan klik, penjualan (ROAS), dan membangun impresi profesional.</p>
+                
+                <ul class="service-perks">
+                    <li><i class="fas fa-check"></i> Direct-Response Video Structure</li>
+                    <li><i class="fas fa-check"></i> Call-to-Action (CTA) Endscreens</li>
+                    <li><i class="fas fa-check"></i> Color Grading Sinematik Brand</li>
+                    <li><i class="fas fa-check"></i> Variasi Format (1:1, 9:16, 16:9)</li>
+                </ul>
+
+                <a href="#calculator" class="cta-link" onclick="selectServiceInCalc('ads')">Pilih Paket Iklan →</a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-card interactive-tilt">
+                <div class="service-icon"><i class="fas fa-podcast"></i></div>
+                <div class="service-badge">Repurposing</div>
+                <h3>Podcast & Webinar Repurpose</h3>
+                <p>Mengubah rekaman podcast atau webinar 1-2 jam menjadi puluhan klip viral siap sebar untuk TikTok, Reels, dan Shorts tanpa Anda perlu repot memilih momen penting.</p>
+                
+                <ul class="service-perks">
+                    <li><i class="fas fa-check"></i> Multi-Camera Dynamic Auto-Switching</li>
+                    <li><i class="fas fa-check"></i> AI Highlight Curation & Culling</li>
+                    <li><i class="fas fa-check"></i> Waveform & Speaker Name Badges</li>
+                    <li><i class="fas fa-check"></i> Batch Delivery dalam Jumlah Banyak</li>
+                </ul>
+
+                <a href="#calculator" class="cta-link" onclick="selectServiceInCalc('podcast')">Pilih Paket Podcast →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE EDITING STYLES SHOWCASE -->
+    <section id="styles" class="styles-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-shapes"></i> Pilihan Vibe & Gaya</div>
+            <h2>PILIH GAYA EDITING YANG COCOK UNTUK ANDA</h2>
+            <p>Klik setiap kartu style di bawah untuk melihat breakdown teknik dan rekomendasi penggunaannya.</p>
+        </div>
+
+        <div class="styles-container">
+            <!-- Style Navigation Tabs -->
+            <div class="style-tabs">
+                <button class="style-tab-btn active" data-style="hormozi">
+                    <i class="fas fa-fire"></i>
+                    <div>
+                        <strong>Hormozi High-Energy</strong>
+                        <small>Viral TikTok/Reels</small>
+                    </div>
+                </button>
+                <button class="style-tab-btn" data-style="vox">
+                    <i class="fas fa-newspaper"></i>
+                    <div>
+                        <strong>Vox Documentary</strong>
+                        <small>Deep Storytelling</small>
+                    </div>
+                </button>
+                <button class="style-tab-btn" data-style="ali">
+                    <i class="fas fa-feather"></i>
+                    <div>
+                        <strong>Clean Aesthetic Vlog</strong>
+                        <small>Lifestyle & Edukasi</small>
+                    </div>
+                </button>
+                <button class="style-tab-btn" data-style="cyber">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <strong>Cinematic Commercial</strong>
+                        <small>Brand Ads & Launch</small>
+                    </div>
+                </button>
+            </div>
+
+            <!-- Style Display Card -->
+            <div class="style-detail-box" id="styleDetailBox">
+                <div class="style-visual">
+                    <div class="style-preview-canvas" id="styleCanvas">
+                        <div class="style-badge-tag" id="styleTag">🔥 High Retention Guaranteed</div>
+                        <h3 id="styleHeading">Gaya Alex Hormozi (Fast-Paced & Energetic)</h3>
+                        <p id="styleDesc">Gaya editing dengan kecepatan tinggi yang dirancang untuk membunuh kebosanan audiens. Menggunakan kata kunci beranimasi warna-warni, sound effect di setiap transisi, zoom punch, dan emoji pop-up.</p>
+                        
+                        <div class="style-features-grid" id="styleFeatures">
+                            <div class="s-feat"><i class="fas fa-bolt"></i> <span>Auto Kinetic Subtitles</span></div>
+                            <div class="s-feat"><i class="fas fa-volume-high"></i> <span>Punchy Pop & Whoosh SFX</span></div>
+                            <div class="s-feat"><i class="fas fa-magnifying-glass-plus"></i> <span>Dynamic Zoom In/Out</span></div>
+                            <div class="s-feat"><i class="fas fa-icons"></i> <span>3D Emojis & Stock Overlays</span></div>
+                        </div>
+
+                        <div class="style-meta-row">
+                            <div class="meta-item">
+                                <span>Platform Ideal:</span>
+                                <strong id="stylePlatform">TikTok, Instagram Reels, YT Shorts</strong>
+                            </div>
+                            <div class="meta-item">
+                                <span>Target Audiens:</span>
+                                <strong id="styleAudience">Gen-Z, Digital Entrepreneurs, Creators</strong>
+                            </div>
+                            <div class="meta-item">
+                                <span>Retensi Rata-rata:</span>
+                                <strong class="text-accent" id="styleRetention">+90% Completion Rate</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SHOWCASE -->
+    <section id="portfolio" class="portfolio-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-photo-film"></i> Karya Terpilih</div>
+            <h2>HASIL PRODUKSI & SHOWCASE</h2>
+            <p>Jelajahi berbagai proyek video yang telah kami selesaikan dengan metrik performa nyata.</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="portfolio-filter-bar">
+            <button class="port-filter-btn active" data-filter="all">Semua Video</button>
+            <button class="port-filter-btn" data-filter="shorts">📱 Shorts & Reels (9:16)</button>
+            <button class="port-filter-btn" data-filter="youtube">🎬 YouTube Long-form</button>
+            <button class="port-filter-btn" data-filter="ads">🎯 Commercial & Ads</button>
+        </div>
+
+        <!-- Showcase Grid -->
+        <div class="portfolio-grid">
+            
+            <!-- Item 1 -->
+            <div class="portfolio-card" data-category="shorts">
+                <div class="port-thumbnail short-thumb">
+                    <div class="port-badge-top"><i class="fab fa-tiktok"></i> TikTok Viral</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-eye"></i> 2.4M Views</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">Short-Form Content</span>
+                    <h4>Fintech Explainer Reel: "Cara Mengatur Cashflow 2026"</h4>
+                    <p>Hook 3 detik pertama dengan motion kinetic title dan sound design imersif menghasilkan retensi 88%.</p>
+                    <div class="port-tags">
+                        <span>#CapCutPro</span> <span>#HormoziStyle</span> <span>#Kinetic</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="portfolio-card" data-category="youtube">
+                <div class="port-thumbnail yt-thumb">
+                    <div class="port-badge-top"><i class="fab fa-youtube"></i> 4K Documentary</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-clock"></i> 64% AVD (18 Mins)</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">YouTube Long-Form</span>
+                    <h4>Mini Doc: "Revolusi AI di Industri Kreatif Indonesia"</h4>
+                    <p>Pacing ala Vox dengan custom animated charts, paper-texture maps, dan color grading sinematik.</p>
+                    <div class="port-tags">
+                        <span>#PremierePro</span> <span>#VoxStyle</span> <span>#AfterEffects</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="portfolio-card" data-category="ads">
+                <div class="port-thumbnail ads-thumb">
+                    <div class="port-badge-top"><i class="fas fa-bullseye"></i> High ROAS Ad</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-arrow-trend-up"></i> ROAS 4.8x</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">Commercial & Ads</span>
+                    <h4>Brand Launch: "Artisan Coffee Roasters Series"</h4>
+                    <p>Macro B-Roll sinematik, sound foley tetesan kopi yang renyah, dan CTA dengan penawaran menarik.</p>
+                    <div class="port-tags">
+                        <span>#ColorGrading</span> <span>#SoundDesign</span> <span>#MetaAds</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="portfolio-card" data-category="shorts">
+                <div class="port-thumbnail short-thumb-2">
+                    <div class="port-badge-top"><i class="fab fa-instagram"></i> IG Reels</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-eye"></i> 1.1M Views</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">Short-Form Content</span>
+                    <h4>Fitness Coach: "5 Kesalahan Fatal Saat Bulking"</h4>
+                    <p>Transisi split-screen dinamis, 3D anatomical overlays, dan pacing tanpa jeda kosong.</p>
+                    <div class="port-tags">
+                        <span>#ReelsViral</span> <span>#AudioDenoise</span> <span>#FastCuts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="portfolio-card" data-category="youtube">
+                <div class="port-thumbnail yt-thumb-2">
+                    <div class="port-badge-top"><i class="fab fa-youtube"></i> Tech Review</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-eye"></i> 450K Views</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">YouTube Long-Form</span>
+                    <h4>Studio Desk Setup 2026: "Produktivitas Maksimal"</h4>
+                    <p>Minimalist aesthetic editing, lo-fi soundscape, smooth pan-in transitions, dan color grade moody.</p>
+                    <div class="port-tags">
+                        <span>#AliAbdaalStyle</span> <span>#CleanMinimal</span> <span>#4KHDR</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="portfolio-card" data-category="ads">
+                <div class="port-thumbnail ads-thumb-2">
+                    <div class="port-badge-top"><i class="fas fa-bolt"></i> SaaS Promo</div>
+                    <div class="port-play-overlay">
+                        <div class="play-circle"><i class="fas fa-play"></i></div>
+                        <span>Lihat Breakdown</span>
+                    </div>
+                    <div class="port-metric-tag"><i class="fas fa-chart-line"></i> +320% Signups</div>
+                </div>
+                <div class="port-content">
+                    <span class="port-category">Commercial & Ads</span>
+                    <h4>App Walkthrough & Motion Graphics Teaser</h4>
+                    <p>3D App UI Mockup, particle glow effect, dan tipografi modern yang meningkatkan kredibilitas produk.</p>
+                    <div class="port-tags">
+                        <span>#MotionGraphic</span> <span>#SaaSProduct</span> <span>#CyberLook</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INTERACTIVE PROJECT PRICE & BRIEF ESTIMATOR CALCULATOR -->
+    <section id="calculator" class="calculator-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-calculator"></i> Estimasi Real-Time</div>
+            <h2>KALKULATOR ESTIMASI BIAYA & PROYEK</h2>
+            <p>Sesuaikan kebutuhan video Anda di bawah. Dapatkan perkiraan biaya langsung dan kirim brief via WhatsApp dalam satu klik!</p>
+        </div>
+
+        <div class="calc-wrapper">
+            <!-- Left Side: Interactive Input Controls -->
+            <div class="calc-inputs">
+                
+                <!-- 1. Tipe Video -->
+                <div class="calc-group">
+                    <label class="calc-label"><span class="step-num">1</span> Pilih Jenis Video:</label>
+                    <div class="calc-type-grid">
+                        <label class="type-card active">
+                            <input type="radio" name="videoType" value="shorts" data-price="200000" data-name="Short-Form (Reels/TikTok)" data-turnaround="0.5" checked>
+                            <div class="type-icon"><i class="fas fa-mobile-screen"></i></div>
+                            <div class="type-info">
+                                <strong>Short-Form (Reels/TikTok)</strong>
+                                <small>Durasi 30-90 Detik | 9:16</small>
+                            </div>
+                            <div class="type-base-price">Rp 200.000 / vid</div>
+                        </label>
+
+                        <label class="type-card">
+                            <input type="radio" name="videoType" value="youtube" data-price="350000" data-name="YouTube Long-Form" data-turnaround="1.5">
+                            <div class="type-icon"><i class="fab fa-youtube"></i></div>
+                            <div class="type-info">
+                                <strong>YouTube Long-Form</strong>
+                                <small>Durasi 8-15 Menit | 16:9</small>
+                            </div>
+                            <div class="type-base-price">Rp 350.000 / vid</div>
+                        </label>
+
+                        <label class="type-card">
+                            <input type="radio" name="videoType" value="ads" data-price="450000" data-name="Commercial & Iklan Produk" data-turnaround="1.0">
+                            <div class="type-icon"><i class="fas fa-bullhorn"></i></div>
+                            <div class="type-info">
+                                <strong>Commercial & Iklan Produk</strong>
+                                <small>High-Conversion Hook & CTA</small>
+                            </div>
+                            <div class="type-base-price">Rp 450.000 / vid</div>
+                        </label>
+
+                        <label class="type-card">
+                            <input type="radio" name="videoType" value="podcast" data-price="750000" data-name="Podcast Repurposing Pack" data-turnaround="2.0">
+                            <div class="type-icon"><i class="fas fa-podcast"></i></div>
+                            <div class="type-info">
+                                <strong>Podcast Repurposing Pack</strong>
+                                <small>Full Episode + 5 Viral Shorts</small>
+                            </div>
+                            <div class="type-base-price">Rp 750.000 / pack</div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 2. Jumlah Video Range Slider -->
+                <div class="calc-group">
+                    <div class="calc-label-row">
+                        <label class="calc-label"><span class="step-num">2</span> Jumlah Video / Paket:</label>
+                        <span class="range-val-badge" id="videoQtyDisplay">4 Video (Paket Mingguan)</span>
+                    </div>
+                    <div class="slider-container">
+                        <input type="range" id="videoQtySlider" min="1" max="20" value="4" class="custom-range">
+                        <div class="slider-ticks">
+                            <span>1 Vid</span>
+                            <span>4 Vids (Hemat 5%)</span>
+                            <span>10 Vids (Hemat 10%)</span>
+                            <span>20 Vids (Hemat 15%)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Add-on Fitur Ekstra -->
+                <div class="calc-group">
+                    <label class="calc-label"><span class="step-num">3</span> Pilih Fitur Tambahan (Add-ons):</label>
+                    <div class="addons-grid">
+                        
+                        <label class="addon-checkbox">
+                            <input type="checkbox" id="addonSubs" value="35000" checked>
+                            <span class="checkmark"><i class="fas fa-check"></i></span>
+                            <div class="addon-text">
+                                <strong>Dynamic Kinetic Subtitles & Emoji</strong>
+                                <small>+Rp 35.000 / video</small>
+                            </div>
+                        </label>
+
+                        <label class="addon-checkbox">
+                            <input type="checkbox" id="addonSfx" value="40000" checked>
+                            <span class="checkmark"><i class="fas fa-check"></i></span>
+                            <div class="addon-text">
+                                <strong>Pro Sound Design & Foley SFX</strong>
+                                <small>+Rp 40.000 / video</small>
+                            </div>
+                        </label>
+
+                        <label class="addon-checkbox">
+                            <input type="checkbox" id="addonColor" value="50000">
+                            <span class="checkmark"><i class="fas fa-check"></i></span>
+                            <div class="addon-text">
+                                <strong>Cinematic 4K Color Grading</strong>
+                                <small>+Rp 50.000 / video</small>
+                            </div>
+                        </label>
+
+                        <label class="addon-checkbox">
+                            <input type="checkbox" id="addonThumb" value="45000">
+                            <span class="checkmark"><i class="fas fa-check"></i></span>
+                            <div class="addon-text">
+                                <strong>Custom High-CTR Thumbnail Design</strong>
+                                <small>+Rp 45.000 / video</small>
+                            </div>
+                        </label>
+
+                        <label class="addon-checkbox">
+                            <input type="checkbox" id="addonRush" value="100000">
+                            <span class="checkmark"><i class="fas fa-check"></i></span>
+                            <div class="addon-text">
+                                <strong>⚡ 24-Hour Express Rush Turnaround</strong>
+                                <small>+Rp 100.000 / batch</small>
+                            </div>
+                        </label>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Live Price Summary & Order Card -->
+            <div class="calc-summary-col">
+                <div class="summary-card" id="summaryCard">
+                    <div class="summary-header">
+                        <div class="summary-title"><i class="fas fa-receipt"></i> Rincian Estimasi Proyek</div>
+                        <span class="status-indicator">Live Calculation</span>
+                    </div>
+
+                    <div class="summary-body">
+                        <div class="summary-row">
+                            <span>Paket Layanan:</span>
+                            <strong id="sumVideoType">Short-Form (Reels/TikTok)</strong>
+                        </div>
+                        <div class="summary-row">
+                            <span>Jumlah Video:</span>
+                            <strong id="sumQty">4 Video</strong>
+                        </div>
+                        <div class="summary-row">
+                            <span>Harga Dasar:</span>
+                            <span id="sumBaseTotal">Rp 800.000</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Fitur Tambahan (Add-ons):</span>
+                            <span id="sumAddonTotal">Rp 300.000</span>
+                        </div>
+                        <div class="summary-row discount-row" id="discountRow" style="display: flex;">
+                            <span>Diskon Volume Paket:</span>
+                            <span class="discount-tag" id="sumDiscount">-Rp 55.000 (5%)</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-turnaround">
+                            <i class="fas fa-stopwatch"></i>
+                            <span>Estimasi Selesai: <strong id="sumTurnaround">2 - 3 Hari Kerja</strong></span>
+                        </div>
+
+                        <div class="summary-total-box">
+                            <span class="total-label">Total Estimasi Investasi:</span>
+                            <div class="total-price-display" id="totalPriceDisplay">
+                                <span class="currency">Rp</span>
+                                <span class="amount" id="totalAmount">1.045.000</span>
+                            </div>
+                            <small class="tax-note">*Sudah termasuk 2x revisi minor gratis + Garansi file 4K</small>
+                        </div>
+
+                        <!-- WhatsApp Direct Launcher Button -->
+                        <a href="#" target="_blank" class="btn-primary btn-whatsapp" id="btnWhatsappOrder">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Konsultasi & Kunci Slot via WhatsApp</span>
+                        </a>
+
+                        <div class="guarantee-badges">
+                            <span><i class="fas fa-shield-halved"></i> Garansi Kepuasan</span>
+                            <span><i class="fas fa-lock"></i> Kerahasiaan Footage 100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS / PROCESS -->
+    <section id="process" class="process-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-diagram-project"></i> Alur Kerja Praktis</div>
+            <h2>CARA KERJA CEPAT & TANPA RIBET</h2>
+            <p>4 langkah mudah dari kirim bahan mentah hingga video viral siap tayang di media sosial Anda.</p>
+        </div>
+
+        <div class="process-timeline">
+            <!-- Step 1 -->
+            <div class="process-step-card">
+                <div class="step-badge">01</div>
+                <div class="step-icon"><i class="fas fa-cloud-arrow-up"></i></div>
+                <h4>Kirim Raw Footage & Brief</h4>
+                <p>Upload video mentah Anda via Google Drive / WeTransfer. Sertakan referensi gaya atau biarkan kami racik konsep terbaiknya.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="process-step-card">
+                <div class="step-badge">02</div>
+                <div class="step-icon"><i class="fas fa-scissors"></i></div>
+                <h4>Rough Cut & Retention Pacing</h4>
+                <p>Kami membuang bagian hening, merapikan struktur cerita, dan menyusun hook pembuka yang memicu rasa penasaran penonton.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="process-step-card">
+                <div class="step-badge">03</div>
+                <div class="step-icon"><i class="fas fa-wand-magic"></i></div>
+                <h4>Color Grade, SFX, & Subtitle</h4>
+                <p>Polesan visual sinematik, efek suara punchy di setiap detik, dan teks animasi dinamis ala kreator top dunia.</p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="process-step-card">
+                <div class="step-badge">04</div>
+                <div class="step-icon"><i class="fas fa-circle-check"></i></div>
+                <h4>Review, Revisi, & Final 4K Master</h4>
+                <p>Review hasil video melalui link interaktif. Jika ada bagian yang perlu disesuaikan, revisi langsung dikerjakan hingga puas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION WITH LIVE SEARCH -->
+    <section id="faq" class="faq-section fade-up">
+        <div class="section-header">
+            <div class="section-badge"><i class="fas fa-circle-question"></i> Tanya Jawab</div>
+            <h2>PERTANYAAN YANG SERING DIAJUKAN</h2>
+            <p>Punya pertanyaan sebelum memulai? Cari jawaban cepat di bawah ini.</p>
+        </div>
+
+        <!-- FAQ Quick Search Bar -->
+        <div class="faq-search-box">
+            <i class="fas fa-magnifying-glass"></i>
+            <input type="text" id="faqSearchInput" placeholder="Cari pertanyaan... (contoh: revisi, durasi, kirim bahan)">
+        </div>
+
+        <div class="faq-container" id="faqContainer">
+            
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Bagaimana cara saya mengirim bahan mentah (raw footage) ke editor?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Anda cukup mengunggah file video Anda ke <strong>Google Drive, Dropbox, atau WeTransfer</strong>, lalu kirimkan link folder tersebut saat konsultasi via WhatsApp. Pastikan akses link diatur ke <em>"Anyone with the link can view/download"</em>.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Berapa kali kesempatan revisi yang saya dapatkan?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Setiap paket sudah mencakup <strong>2x revisi minor gratis</strong> (seperti penyesuaian teks, pergantian sound effect, pemotongan detik tertentu, atau perubahan musik latar). Kami selalu memastikan Anda 100% puas dengan hasil akhir sebelum menyerahkan master file.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Berapa lama waktu pengerjaan untuk satu video?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Untuk video short-form (Reels/TikTok), waktu pengerjaan normal adalah <strong>24 - 48 jam</strong>. Untuk video panjang (YouTube), sekitar <strong>2 - 4 hari kerja</strong> tergantung kompleksitas. Jika Anda butuh kilat, kami menyediakan opsi <strong>24-Hour Express Rush</strong>.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Apakah bisa berlangganan paket bulanan (retainer)?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Tentu saja! Kami memiliki <strong>Paket Retainer Bulanan</strong> (misal 12 - 30 video per bulan) dengan potongan harga spesial hingga 20% dan prioritas pengerjaan khusus untuk kreator aktif atau brand.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Format dan resolusi apa yang akan saya terima?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                    <p>Kami mengirimkan file master <strong>MP4 / MOV kualitas tinggi (Full HD 1080p atau 4K 60FPS)</strong> yang sudah dioptimasi untuk kompresi algoritma Instagram, TikTok, dan YouTube agar tidak buram saat diupload.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section id="contact" class="final-cta-section fade-up">
+        <div class="cta-card">
+            <div class="cta-glow-bg"></div>
+            <div class="cta-content">
+                <div class="section-badge"><i class="fas fa-fire"></i> Ready to Level Up?</div>
+                <h2 class="gradient-text">SAATNYA VIDEO ANDA DILIHAT JUTAAN ORANG.</h2>
+                <p>Jangan biarkan ide bagus Anda tenggelam karena editing yang datar. Konsultasikan konsep video Anda sekarang secara gratis!</p>
+                
+                <div class="cta-actions">
+                    <a href="#calculator" class="btn-primary btn-glow btn-large">
+                        <i class="fab fa-whatsapp"></i> Mulai Proyek Sekarang
+                    </a>
+                    <a href="#before-after" class="btn-secondary btn-large">
+                        <i class="fas fa-play"></i> Lihat Portofolio
+                    </a>
+                </div>
+
+                <div class="cta-guarantee">
+                    <span><i class="fas fa-shield-check"></i> Respon Cepat < 15 Menit</span>
+                    <span><i class="fas fa-sparkles"></i> Free Brief & Concept Brainstorming</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-icon"><i class="fas fa-play"></i></div>
+                    <span>TCR.<span>STUDIO</span></span>
+                </div>
+                <p>Creative High-Retention Video Editing & Motion Graphics untuk Kreator, Agensi, dan Brand Modern.</p>
+                <div class="location-tag">
+                    <i class="fas fa-location-dot"></i> Bogor & Remote Worldwide
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#hero">Beranda</a>
+                <a href="#before-after">Before & After</a>
+                <a href="#services">Layanan</a>
+                <a href="#portfolio">Portofolio</a>
+                <a href="#calculator">Kalkulator Biaya</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Layanan</h4>
+                <a href="#calculator" onclick="selectServiceInCalc('shorts')">TikTok & Reels Video</a>
+                <a href="#calculator" onclick="selectServiceInCalc('youtube')">YouTube Long-Form</a>
+                <a href="#calculator" onclick="selectServiceInCalc('ads')">Commercial & Iklan</a>
+                <a href="#calculator" onclick="selectServiceInCalc('podcast')">Podcast Repurpose</a>
+            </div>
+
+            <div class="footer-social">
+                <h4>Hubungi & Ikuti</h4>
+                <p class="social-note">Dapatkan update tips editing & studi kasus konten:</p>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <div class="copy-container">
+                <p>&copy; 2026 Try Cipta Ramadhan (TCR Studio). All rights reserved.</p>
+                <div class="copy-badges">
+                    <span>Crafted with 🔥 High Retention Standard</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING WHATSAPP BUTTON -->
+    <div class="floating-wa" id="floatingWa">
+        <a href="https://wa.me/6281234567890?text=Halo%20TCR%20Studio,%20saya%20tertarik%20untuk%20konsultasi%20jasa%20video%20editor" target="_blank" class="wa-btn" aria-label="Chat WhatsApp Langsung">
+            <div class="wa-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="wa-tooltip">
+                <span class="wa-status"><span class="pulse-dot"></span> Online</span>
+                <strong>Chat Editor Sekarang</strong>
+            </div>
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script src="animasi.js"></script>
+</body>
+
+</html>
